@@ -1,0 +1,39 @@
+# Environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies (install locally, never commit)
+**/node_modules/
+**/vendor/
+**/venv/
+**/__pycache__/
+*.pyc
+
+# WhatsApp session and runtime state
+**/baileys_auth/
+**/.runtime/
+
+# Laravel runtime
+backend-laravel/storage/app/*
+backend-laravel/storage/framework/cache/*
+backend-laravel/storage/framework/sessions/*
+backend-laravel/storage/framework/views/*
+backend-laravel/storage/logs/*
+backend-laravel/bootstrap/cache/*
+!backend-laravel/storage/**/.gitignore
+backend-laravel/public/build/
+backend-laravel/public/hot
+
+# Database exports
+*.sql
+
+# Logs and backups
+**/*.log
+.codex-backups/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

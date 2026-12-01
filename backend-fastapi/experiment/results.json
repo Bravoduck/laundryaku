@@ -1,0 +1,195 @@
+{
+  "grid_group": {
+    "w1.0_t0.2": 40,
+    "w1.0_t0.25": 38,
+    "w1.0_t0.3": 37,
+    "w1.0_t0.35": 37,
+    "w1.0_t0.4": 31,
+    "w1.0_t0.45": 26,
+    "w0.8_t0.2": 40,
+    "w0.8_t0.25": 40,
+    "w0.8_t0.3": 38,
+    "w0.8_t0.35": 39,
+    "w0.8_t0.4": 32,
+    "w0.8_t0.45": 31,
+    "w0.7_t0.2": 41,
+    "w0.7_t0.25": 41,
+    "w0.7_t0.3": 41,
+    "w0.7_t0.35": 39,
+    "w0.7_t0.4": 34,
+    "w0.7_t0.45": 32,
+    "w0.6_t0.2": 41,
+    "w0.6_t0.25": 41,
+    "w0.6_t0.3": 42,
+    "w0.6_t0.35": 39,
+    "w0.6_t0.4": 37,
+    "w0.6_t0.45": 33,
+    "w0.5_t0.2": 42,
+    "w0.5_t0.25": 42,
+    "w0.5_t0.3": 43,
+    "w0.5_t0.35": 42,
+    "w0.5_t0.4": 40,
+    "w0.5_t0.45": 33
+  },
+  "best_config": {
+    "w": 0.5,
+    "threshold": 0.3,
+    "correct": 43
+  },
+  "production": {
+    "w": 0.7,
+    "threshold": 0.3,
+    "correct_group": 41,
+    "correct_strict": 40
+  },
+  "per_category_group": {
+    "harga": {
+      "correct": 5,
+      "total": 6
+    },
+    "layanan": {
+      "correct": 3,
+      "total": 5
+    },
+    "status": {
+      "correct": 4,
+      "total": 5
+    },
+    "perawatan": {
+      "correct": 4,
+      "total": 4
+    },
+    "order": {
+      "correct": 3,
+      "total": 4
+    },
+    "lokasi": {
+      "correct": 3,
+      "total": 4
+    },
+    "pembayaran": {
+      "correct": 4,
+      "total": 4
+    },
+    "promo": {
+      "correct": 4,
+      "total": 5
+    },
+    "keluhan": {
+      "correct": 3,
+      "total": 4
+    },
+    "mesin": {
+      "correct": 4,
+      "total": 4
+    },
+    "luar_domain": {
+      "correct": 4,
+      "total": 5
+    }
+  },
+  "failures_production": [
+    {
+      "q": "ada ongkos jemputnya nggak sih kalo order di sini?",
+      "cat": "harga",
+      "kind": "parafrasa",
+      "expect": 9,
+      "pred": 12,
+      "score": 0.3436,
+      "margin": 0.043,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "kalo buru-buru banget, ada paket yang tiga jam langsung jadi?",
+      "cat": "layanan",
+      "kind": "parafrasa",
+      "expect": 158,
+      "pred": 26,
+      "score": 0.1517,
+      "margin": 0.0137,
+      "confident": false,
+      "in_domain": true
+    },
+    {
+      "q": "minimal kalo mau kiloan itu harus berapa kilo dulu?",
+      "cat": "order",
+      "kind": "parafrasa",
+      "expect": 37,
+      "pred": 115,
+      "score": 0.4769,
+      "margin": 0.0677,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "outletnya tuh patokannya sebelah mana biar gampang nyarinya?",
+      "cat": "lokasi",
+      "kind": "parafrasa",
+      "expect": 107,
+      "pred": 45,
+      "score": 0.412,
+      "margin": 0.0014,
+      "confident": false,
+      "in_domain": true
+    },
+    {
+      "q": "jaminan kalo cucianku rusak tuh sebenernya ada nggak sih?",
+      "cat": "keluhan",
+      "kind": "parafrasa",
+      "expect": 80,
+      "pred": 41,
+      "score": 0.2989,
+      "margin": 0.1195,
+      "confident": false,
+      "in_domain": true
+    },
+    {
+      "q": "bsa cuci sptu putih gk?",
+      "cat": "layanan",
+      "kind": "typo",
+      "expect": 42,
+      "pred": 39,
+      "score": 0.3746,
+      "margin": 0.1954,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "cucianku udh jdi blm y?",
+      "cat": "status",
+      "kind": "typo",
+      "expect": 69,
+      "pred": 72,
+      "score": 0.3117,
+      "margin": 0.0294,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "prmo hri ini apa aj?",
+      "cat": "promo",
+      "kind": "typo",
+      "expect": 35,
+      "pred": 11,
+      "score": 0.246,
+      "margin": 0.0183,
+      "confident": false,
+      "in_domain": false
+    },
+    {
+      "q": "cuaca besok di jakarta hujan nggak ya?",
+      "cat": "luar_domain",
+      "kind": "luar_domain",
+      "expect": null,
+      "pred": 101,
+      "score": 0.3504,
+      "margin": 0.1775,
+      "confident": true,
+      "in_domain": true
+    }
+  ],
+  "circular_collisions": [],
+  "margin_constant": 0.015,
+  "total_items": 50
+}

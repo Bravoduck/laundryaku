@@ -1,0 +1,35 @@
+{
+ "data": [
+  {
+   "id": "1",
+   "question": "Berapa harga cuci kiloan?",
+   "answer": "Harga cuci kiloan mulai dari Rp7.000 per kg untuk layanan reguler.",
+   "category": "harga",
+   "keywords": "['harga', 'kiloan', 'tarif']",
+   "aliases": "['brp harga kiloan?', 'cuci kiloan berapa?']",
+   "canonical_key": "berapa harga cuci kiloan?",
+   "response_key": "None"
+  },
+  {
+   "id": "2",
+   "question": "Berapa lama proses laundry selesai?",
+   "answer": "Layanan reguler selesai dalam 2 hari, layanan express selesai dalam 1 hari.",
+   "category": "layanan",
+   "keywords": "['lama', 'selesai', 'durasi']",
+   "aliases": "['berapa lama jadinya?', 'kapan selesai?']",
+   "canonical_key": "berapa lama proses laundry selesai?",
+   "response_key": "None"
+  },
+  {
+   "id": "3",
+   "question": "Jam berapa laundry buka?",
+   "answer": "Kami buka setiap hari pukul 08.00 sampai 20.00.",
+   "category": "operasional",
+   "keywords": "['jam buka', 'buka', 'tutup']",
+   "aliases": "['buka jam berapa?', 'tutup jam berapa?']",
+   "canonical_key": "jam berapa laundry buka?",
+   "response_key": "None"
+  }
+ ],
+ "synced_at": 0
+}

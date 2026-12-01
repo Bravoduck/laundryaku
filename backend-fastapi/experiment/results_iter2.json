@@ -1,0 +1,151 @@
+{
+  "grid_group": {
+    "w1.0_t0.2": 42,
+    "w1.0_t0.25": 40,
+    "w1.0_t0.3": 39,
+    "w1.0_t0.35": 39,
+    "w1.0_t0.4": 33,
+    "w1.0_t0.45": 28,
+    "w0.8_t0.2": 42,
+    "w0.8_t0.25": 42,
+    "w0.8_t0.3": 40,
+    "w0.8_t0.35": 41,
+    "w0.8_t0.4": 34,
+    "w0.8_t0.45": 33,
+    "w0.7_t0.2": 43,
+    "w0.7_t0.25": 43,
+    "w0.7_t0.3": 43,
+    "w0.7_t0.35": 41,
+    "w0.7_t0.4": 36,
+    "w0.7_t0.45": 34,
+    "w0.6_t0.2": 43,
+    "w0.6_t0.25": 43,
+    "w0.6_t0.3": 44,
+    "w0.6_t0.35": 41,
+    "w0.6_t0.4": 39,
+    "w0.6_t0.45": 35,
+    "w0.5_t0.2": 44,
+    "w0.5_t0.25": 44,
+    "w0.5_t0.3": 45,
+    "w0.5_t0.35": 44,
+    "w0.5_t0.4": 42,
+    "w0.5_t0.45": 35
+  },
+  "best_config": {
+    "w": 0.5,
+    "threshold": 0.3,
+    "correct": 45
+  },
+  "production": {
+    "w": 0.5,
+    "threshold": 0.3,
+    "correct_group": 45,
+    "correct_strict": 43
+  },
+  "per_category_group": {
+    "harga": {
+      "correct": 5,
+      "total": 6
+    },
+    "layanan": {
+      "correct": 4,
+      "total": 5
+    },
+    "status": {
+      "correct": 4,
+      "total": 5
+    },
+    "perawatan": {
+      "correct": 4,
+      "total": 4
+    },
+    "order": {
+      "correct": 3,
+      "total": 4
+    },
+    "lokasi": {
+      "correct": 4,
+      "total": 4
+    },
+    "pembayaran": {
+      "correct": 4,
+      "total": 4
+    },
+    "promo": {
+      "correct": 5,
+      "total": 5
+    },
+    "keluhan": {
+      "correct": 4,
+      "total": 4
+    },
+    "mesin": {
+      "correct": 4,
+      "total": 4
+    },
+    "luar_domain": {
+      "correct": 4,
+      "total": 5
+    }
+  },
+  "failures_production": [
+    {
+      "q": "ada ongkos jemputnya nggak sih kalo order di sini?",
+      "cat": "harga",
+      "kind": "parafrasa",
+      "expect": 9,
+      "pred": 12,
+      "score": 0.3766,
+      "margin": 0.0405,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "kalo buru-buru banget, ada paket yang tiga jam langsung jadi?",
+      "cat": "layanan",
+      "kind": "parafrasa",
+      "expect": 158,
+      "pred": 82,
+      "score": 0.1635,
+      "margin": 0.0136,
+      "confident": false,
+      "in_domain": true
+    },
+    {
+      "q": "minimal kalo mau kiloan itu harus berapa kilo dulu?",
+      "cat": "order",
+      "kind": "parafrasa",
+      "expect": 37,
+      "pred": 115,
+      "score": 0.5078,
+      "margin": 0.0547,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "cucianku udh jdi blm y?",
+      "cat": "status",
+      "kind": "typo",
+      "expect": 69,
+      "pred": 72,
+      "score": 0.3312,
+      "margin": 0.0389,
+      "confident": true,
+      "in_domain": true
+    },
+    {
+      "q": "cuaca besok di jakarta hujan nggak ya?",
+      "cat": "luar_domain",
+      "kind": "luar_domain",
+      "expect": null,
+      "pred": 101,
+      "score": 0.3602,
+      "margin": 0.1754,
+      "confident": true,
+      "in_domain": true
+    }
+  ],
+  "circular_collisions": [],
+  "margin_constant": 0.015,
+  "total_items": 50
+}

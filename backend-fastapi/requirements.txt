@@ -1,0 +1,7 @@
+fastapi==0.136.0
+uvicorn==0.44.0
+scikit-learn==1.7.2
+Sastrawi==1.0.1
+python-dotenv==1.2.2
+pydantic==2.13.2
+numpy==2.2.6

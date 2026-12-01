@@ -1,0 +1,266 @@
+{
+ "singkatan": [
+  {
+   "q": "brp harga kiloan?",
+   "norm": "berapa harga kiloan",
+   "topik": "harga",
+   "score": 0.613,
+   "conf": true
+  },
+  {
+   "q": "gmn cara order?",
+   "norm": "bagaimana cara order",
+   "topik": "order",
+   "score": 0.625,
+   "conf": true
+  },
+  {
+   "q": "bs antar jemput?",
+   "norm": "bisa antar jemput",
+   "topik": "antar-jemput",
+   "score": 0.865,
+   "conf": true
+  },
+  {
+   "q": "kpn buka?",
+   "norm": "kapan buka",
+   "topik": "jam-operasional",
+   "score": 1.0,
+   "conf": true
+  },
+  {
+   "q": "dmn lokasinya?",
+   "norm": "di mana lokasi",
+   "topik": "lokasi",
+   "score": 0.552,
+   "conf": true
+  },
+  {
+   "q": "tlg ambil cucian sy?",
+   "norm": "tolong ambil cucian saya",
+   "topik": "ambil",
+   "score": 0.493,
+   "conf": true
+  },
+  {
+   "q": "smpe jm brp buka?",
+   "norm": "sampai jam berapa buka",
+   "topik": "jam-operasional",
+   "score": 0.685,
+   "conf": true
+  },
+  {
+   "q": "apakah ad promo?",
+   "norm": "apakah ada promo",
+   "topik": "promo",
+   "score": 0.565,
+   "conf": true
+  },
+  {
+   "q": "spt ap cucian express?",
+   "norm": "seperti apa cucian express",
+   "topik": "express",
+   "score": 0.629,
+   "conf": true
+  },
+  {
+   "q": "knp cucian blm kelar?",
+   "norm": "kenapa cucian belum kelar",
+   "topik": "status/keluhan",
+   "score": 0.372,
+   "conf": true
+  },
+  {
+   "q": "brp hrg cc kiloan?",
+   "norm": "berapa harga cuci kiloan",
+   "topik": "harga",
+   "score": 0.558,
+   "conf": true
+  },
+  {
+   "q": "kpn bka smpe jm brp?",
+   "norm": "kapan buka sampai jam berapa",
+   "topik": "jam-operasional",
+   "score": 0.612,
+   "conf": true
+  },
+  {
+   "q": "gmn klo mw jmput?",
+   "norm": "bagaimana kalau mau jemput",
+   "topik": "jemput",
+   "score": 0.434,
+   "conf": true
+  },
+  {
+   "q": "bs byr pke qris ga?",
+   "norm": "bisa bayar pakai qris tidak",
+   "topik": "pembayaran",
+   "score": 0.66,
+   "conf": true
+  },
+  {
+   "q": "dmn antr klo udh kelar?",
+   "norm": "di mana antar kalau sudah kelar",
+   "topik": "antar",
+   "score": 0.494,
+   "conf": true
+  },
+  {
+   "q": "brpa lm cucian kilat?",
+   "norm": "berapa lama cucian express",
+   "topik": "express/waktu",
+   "score": 0.588,
+   "conf": true
+  },
+  {
+   "q": "tlg cek stts order sy?",
+   "norm": "tolong cek status order saya",
+   "topik": "status",
+   "score": 0.578,
+   "conf": true
+  },
+  {
+   "q": "kaga bs dtg bs jmput?",
+   "norm": "tidak bisa dtg bisa jemput",
+   "topik": "jemput",
+   "score": 0.68,
+   "conf": true
+  },
+  {
+   "q": "smp kpn promo brlaku?",
+   "norm": "sampai kapan promo berlaku",
+   "topik": "promo",
+   "score": 0.501,
+   "conf": true
+  },
+  {
+   "q": "bgs ga hsl cuciny?",
+   "norm": "bagus tidak hasil cucian",
+   "topik": "kualitas",
+   "score": 0.252,
+   "conf": false
+  },
+  {
+   "q": "hrg spatu brp?",
+   "norm": "harga spatu berapa",
+   "topik": "harga-sepatu",
+   "score": 0.439,
+   "conf": true
+  },
+  {
+   "q": "bsa jmput ga?",
+   "norm": "bisa jemput tidak",
+   "topik": "jemput",
+   "score": 0.68,
+   "conf": true
+  },
+  {
+   "q": "dmn lokasiny?",
+   "norm": "di mana lokasi",
+   "topik": "lokasi",
+   "score": 0.552,
+   "conf": true
+  },
+  {
+   "q": "jgn smpe luntur y?",
+   "norm": "jangan sampai luntur y",
+   "topik": "jaminan",
+   "score": 0.55,
+   "conf": false
+  },
+  {
+   "q": "mw komplain gmn?",
+   "norm": "mau komplain bagaimana",
+   "topik": "komplain",
+   "score": 0.661,
+   "conf": true
+  },
+  {
+   "q": "cc karpet bs ga?",
+   "norm": "cuci karpet bisa tidak",
+   "topik": "layanan-karpet",
+   "score": 0.75,
+   "conf": true
+  },
+  {
+   "q": "nnt diantr jm brp?",
+   "norm": "nanti diantar jam berapa",
+   "topik": "antar-waktu",
+   "score": 0.454,
+   "conf": false
+  },
+  {
+   "q": "sy mw tny hrg dkt?",
+   "norm": "saya mau tny harga dekat",
+   "topik": "harga",
+   "score": 0.343,
+   "conf": true
+  },
+  {
+   "q": "klo ilang gmn?",
+   "norm": "kalau hilang bagaimana",
+   "topik": "garansi",
+   "score": 0.463,
+   "conf": true
+  },
+  {
+   "q": "tutup jm brp dongs?",
+   "norm": "tutup jam berapa dongs",
+   "topik": "jam-operasional",
+   "score": 0.681,
+   "conf": true
+  }
+ ],
+ "regresi": [
+  {
+   "q": "berapa harga cuci kiloan?",
+   "score": 0.558,
+   "conf": true
+  },
+  {
+   "q": "bagaimana cara memesan?",
+   "score": 0.429,
+   "conf": true
+  },
+  {
+   "q": "apakah bisa antar jemput?",
+   "score": 0.81,
+   "conf": true
+  },
+  {
+   "q": "kapan laundry buka?",
+   "score": 0.478,
+   "conf": true
+  },
+  {
+   "q": "di mana lokasi outlet?",
+   "score": 0.508,
+   "conf": true
+  },
+  {
+   "q": "tolong ambil cucian saya",
+   "score": 0.493,
+   "conf": true
+  },
+  {
+   "q": "sampai jam berapa buka?",
+   "score": 0.685,
+   "conf": true
+  },
+  {
+   "q": "apakah ada promo?",
+   "score": 0.565,
+   "conf": true
+  },
+  {
+   "q": "seperti apa cucian express?",
+   "score": 0.629,
+   "conf": true
+  },
+  {
+   "q": "kenapa cucian belum selesai?",
+   "score": 0.511,
+   "conf": true
+  }
+ ]
+}
