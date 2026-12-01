@@ -106,6 +106,8 @@ Internal endpoints are protected by shared tokens configured per service; see ea
 - WhatsApp gateway: Node test suites under `backend-whatsapp/tests` covering the device handler, inbox relay, interactions, media and the realtime channel.
 - `scripts/` holds the browser and HTTP QA harnesses used during development, plus the local service launcher scripts.
 
+Design notes for the system as a whole live in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Project structure
 
 ```
