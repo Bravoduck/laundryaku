@@ -4,25 +4,6 @@ A laundry management system with a WhatsApp chatbot that answers customers on it
 
 The system is built as three cooperating services: a Laravel application that runs the admin panel and orchestrates the chatbot, a FastAPI service that scores question similarity, and a Node.js WhatsApp gateway based on Baileys. All three run locally on one machine and are started together by a single launcher.
 
-## Architecture
-
-```mermaid
-flowchart TD
-    A[Customer on WhatsApp] --> B[backend-whatsapp<br/>Baileys gateway, port 3001]
-    B -->|POST /api/chatbot/reply| C[backend-laravel<br/>Laravel 12 + Filament, port 8000]
-    C -->|POST /cosine-similarity| D[backend-fastapi<br/>FastAPI + Sastrawi, port 8001]
-    C --> E[(MySQL<br/>port 3306)]
-    D --> F[Knowledge base snapshot<br/>synced from Laravel]
-    C -->|outbound messages| B
-```
-
-| Service | Stack | Port | Responsibility |
-| --- | --- | --- | --- |
-| backend-laravel | PHP 8.2, Laravel 12, Filament 3, Livewire | 8000 | Admin panel, order operations, chatbot orchestration, WhatsApp inbox |
-| backend-fastapi | Python, FastAPI, scikit-learn, Sastrawi | 8001 | Question matching: TF-IDF cosine similarity with threshold and margin rules |
-| backend-whatsapp | Node.js, Baileys | 3001 | WhatsApp device connection (QR or pairing code), message relay, outbound sending |
-| MySQL | MySQL (XAMPP) | 3306 | Orders, machines, services, promos, knowledge base, chat transcripts |
-
 ## Features
 
 ### Admin panel (Filament)
