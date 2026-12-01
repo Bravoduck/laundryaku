@@ -138,7 +138,6 @@ Internal endpoints are protected by shared tokens configured per service; see ea
 └── stop-all.bat        Stop every service (Windows)
 ```
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design notes.
 
 ## Security notes
 
